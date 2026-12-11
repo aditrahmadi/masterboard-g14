@@ -1,0 +1,11 @@
+﻿pos_x,pos_y,rotation,side,designator,mpn,pack,footprint,value,mount_type
+107.33,-156.64,0.0,top,BSPD1,,,BSPD_G13G14,U4,tht
+166.25,-169.2,40.0,top,D1,,,LED_0603_1608Metric,LED,smt
+51.3,-46.5,-90.0,top,J1,3-6437285-2,,SUPERSEAL 1.0 60 PIN,SUPERSEAL 1.0 60 PIN,tht
+66.69,-144.495,0.0,top,J2,,,PinHeader_1x02_P2.54mm_Vertical,BSPD JUMPER,tht
+159.16,-167.47,180.0,bottom,R1,,,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,R,smt
+47.075,-67.15,90.0,bottom,R2,,,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,1K,smt
+63.725,-45.5,-90.0,bottom,R3,,,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,1K,smt
+158.082,-96.825,0.0,top,U1,,,Powerstage_V.3.4,Powerstage G14,tht
+107.0,-85.35,180.0,top,U2,,,VCU_G14,VCU G14,tht
+175.63,-73.21,0.0,top,U3,,,SIM7600G,SIM7600G,tht

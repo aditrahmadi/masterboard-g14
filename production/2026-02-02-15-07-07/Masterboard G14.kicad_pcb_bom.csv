@@ -1,0 +1,10 @@
+﻿Designator,Quantity,Value,Footprint,Package,MPN,DNP,Mount_Type,Description,Sim.Pins,Height,Mouser Part Number,Mouser Price/Stock,Manufacturer_Name
+BSPD1,1,U4,BSPD_G13G14,,,,tht,,,,,,
+D1,1,LED,LED_0603_1608Metric,,,,smt,Light emitting diode,1=K 2=A,,,,
+J1,1,SUPERSEAL 1.0 60 PIN,SUPERSEAL 1.0 60 PIN,,3-6437285-2,,tht,Body Features: Primary Product Color Black | Configuration Features: Number of Positions 60 | Number of Rows 4 | Number of Signal Positions 60 | PCB Mount Orientation Horizontal | Contact Features: Contact Type Pin | Mating Pin Diameter .039 INCH | Mating Pin Diameter 1 MM | Contact Mating Area Plating Material Gold | Contact Size 1mm | Dimensions: Profile Height from PCB 21.4 MM | Profile Height from PCB .843 INCH | Connector Width 23 MM | Connector Width .906 INCH | Connector Length 78 MM | Connector Leng,,28.45,571-3-6437285-2,https://www.mouser.co.uk/ProductDetail/TE-Connectivity-AMP/3-6437285-2?qs=XhI5AayaxxX4e1X45XEdGg%3D%3D,TE Connectivity
+J2,1,BSPD JUMPER,PinHeader_1x02_P2.54mm_Vertical,,,,tht,"Generic connector, single row, 01x02, script generated",,,,,
+R1,1,R,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,,,,smt,Resistor,,,,,
+"R2, R3",2,1K,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,,,,smt,Resistor,,,,,
+U1,1,Powerstage G14,Powerstage_V.3.4,,,,tht,,,,,,
+U2,1,VCU G14,VCU_G14,,,,tht,,,,,,
+U3,1,SIM7600G,SIM7600G,,,,tht,,,,,,
